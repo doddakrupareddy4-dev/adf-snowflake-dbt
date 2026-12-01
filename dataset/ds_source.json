@@ -10,7 +10,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": "Customers_100.csv",
+				"fileName": "Orders_250.csv",
+				"folderPath": "sample",
 				"fileSystem": "krupasource"
 			},
 			"columnDelimiter": ",",
