@@ -50,17 +50,51 @@
 				"inputs": [
 					{
 						"referenceName": "ds_src_csv_param",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"fileName": {
+								"value": "@pipeline().parameters.fileName",
+								"type": "Expression"
+							},
+							"folderName": {
+								"value": "@pipeline().parameters.sourcefolder",
+								"type": "Expression"
+							}
+						}
 					}
 				],
 				"outputs": [
 					{
 						"referenceName": "ds_sink_csv_param",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"fileName": {
+								"value": "@pipeline().parameters.fileName",
+								"type": "Expression"
+							},
+							"folderName": {
+								"value": "@pipeline().parameters.targetfolder",
+								"type": "Expression"
+							}
+						}
 					}
 				]
 			}
 		],
+		"parameters": {
+			"fileName": {
+				"type": "string",
+				"defaultValue": "orders_250.csv"
+			},
+			"sourcefolder": {
+				"type": "string",
+				"defaultValue": "sample"
+			},
+			"targetfolder": {
+				"type": "string",
+				"defaultValue": "sampleraw"
+			}
+		},
 		"annotations": []
 	}
 }
