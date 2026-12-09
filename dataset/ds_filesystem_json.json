@@ -1,0 +1,40 @@
+{
+	"name": "ds_filesystem_json",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "FileServer1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "FileServerLocation",
+				"fileName": "WeatherReports.json"
+			}
+		},
+		"schema": {
+			"type": "object",
+			"properties": {
+				"Report_ID": {
+					"type": "integer"
+				},
+				"City": {
+					"type": "string"
+				},
+				"Temperature_C": {
+					"type": "integer"
+				},
+				"Humidity_Percent": {
+					"type": "integer"
+				},
+				"Condition": {
+					"type": "string"
+				},
+				"Report_Date": {
+					"type": "string"
+				}
+			}
+		}
+	}
+}

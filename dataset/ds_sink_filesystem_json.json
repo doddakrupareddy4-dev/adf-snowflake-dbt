@@ -1,0 +1,19 @@
+{
+	"name": "ds_sink_filesystem_json",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDataLakeStorage1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "sampleraw",
+				"fileSystem": "kruparaw"
+			}
+		},
+		"schema": {}
+	}
+}
